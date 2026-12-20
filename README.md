@@ -10,6 +10,25 @@ Based on LangChain's Agents From Scratch project. The original MIT copyright and
 
 ## Offline Mock Demo (No API Key)
 
+![Support Agent Assistant web interface running locally in offline mock mode](notebooks/img/support-workspace-demo.png)
+
+*Offline mock demo: sample inbox, rule-based triage, predefined drafts, and human approval. No API key is required, and no real emails are sent.*
+
+### Web Interface
+
+With project dependencies installed, launch the frontend from the project root:
+
+```shell
+source .venv/bin/activate
+python -m email_assistant.demo_web
+```
+
+Open **http://127.0.0.1:8080** in your browser. Select a sample email, click **Run triage**, and approve or reject the draft when a reply is needed. Use `--port 8081` if port 8080 is already occupied. Review sessions are held in memory for up to one hour; restarting the server clears them. This is a local development demo, not a production deployment.
+
+The screenshot is a preview of the interface; the localhost address only works after starting the server on your own computer. The original AI workflows still require API credentials.
+
+### Terminal Demo
+
 With project dependencies installed, run this interactive terminal demo from the project root:
 
 ```shell
