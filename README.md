@@ -4,8 +4,6 @@ A LangGraph-based email assistant for triaging incoming messages, drafting respo
 
 The project includes runnable implementations in `src/email_assistant`, notebooks covering agent development and evaluation, and an automated test suite.
 
-Based on LangChain's Agents From Scratch project. The original MIT copyright and permission notice are preserved in [LICENSE](LICENSE).
-
 ![overview](notebooks/img/overview.png)
 
 ## Offline Mock Demo (No API Key)
