@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Agent Assistant · Workspace</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="Support Agent Assistant home"><span class="brand-mark">s</span><span>support<span class="brand-dot">.</span><small>AGENT ASSISTANT</small></span></a>
+    <div class="workspace-label">YOUR WORKSPACE</div>
+    <div class="nav-item active"><span aria-hidden="true">▤</span> Inbox <span class="nav-count">4</span></div>
+    <div class="sidebar-note"><span class="online-dot"></span> Local workspace<p>Your data stays on this machine. No account or API key needed.</p></div>
+    <div class="profile"><span class="avatar">YO</span><div>Your workspace<small>Offline demonstration</small></div></div>
+  </aside>
+  <main>
+    <header class="topbar"><span>Workspace <span class="slash">/</span> <strong>Inbox</strong></span><span class="mode-pill"><span class="online-dot"></span> MOCK MODE</span></header>
+    <section class="page-heading"><div><div class="eyebrow">LESS BUSYWORK. MORE HUMAN SUPPORT.</div><h1>Support workspace</h1><p>A little help with your inbox. You stay in control.</p></div><span class="local-label">Powered by LangGraph</span></section>
+    <div class="demo-banner"><span class="info-icon" aria-hidden="true">i</span><div><strong>A safe space to try things out.</strong> This demo uses sample emails and predefined replies. No AI calls or real emails are sent.</div></div>
+    <section class="stats" aria-label="Session overview">
+      <div class="stat"><span>Sample messages</span><strong>04 <small>ready to explore</small></strong></div>
+      <div class="stat"><span>Triaged this session</span><strong id="triaged-count">00</strong></div>
+      <div class="stat"><span>Simulated approvals</span><strong id="approved-count">00</strong></div>
+    </section>
+    <section class="workspace">
+      <div class="inbox-panel"><div class="panel-heading"><h2>Sample inbox <span>4</span></h2><span class="muted">Demo data</span></div><div class="inbox-caption">Select a message to get started</div><div id="email-list" aria-label="Sample emails"><p class="loading">Loading sample messages…</p></div><div class="inbox-footer">Four scenarios. One thoughtful workflow.</div></div>
+      <div class="detail-panel">
+        <div class="message-toolbar"><span class="section-label">EMAIL PREVIEW</span><span id="scenario-label" class="subtle-pill">Support request</span></div>
+        <div class="message"><h2 id="email-subject">Choose an email</h2><div class="sender-row"><span id="sender-avatar" class="avatar">CU</span><div><strong id="email-from">Sample inbox</strong><small>to support@yourworkspace.example</small></div><span class="muted sample-time">Sample message</span></div><p id="email-body">Select a sample email to see how the assistant handles it.</p></div>
+        <div class="assistant-panel"><div class="assistant-header"><span class="assistant-icon" aria-hidden="true">s</span><div><h3>Assistant workspace</h3><p>Rule-based assistance. Human-approved actions.</p></div></div>
+          <ol class="steps" aria-label="Workflow progress"><li id="step-triage" class="current"><span>1</span> Triage</li><li id="step-draft"><span>2</span> Draft</li><li id="step-review"><span>3</span> Review</li></ol>
+          <div id="initial-state" class="initial-state"><h3>A clearer inbox starts here.</h3><p>Run triage to classify this email and, when a reply is needed, prepare a draft for your review.</p></div>
+          <div id="result" hidden><div class="result-heading"><span id="classification" class="classification"></span><span id="status-label" class="muted"></span></div><p id="reason"></p><div id="draft-section" hidden><div class="draft-label">SUGGESTED REPLY <span>Predefined template</span></div><blockquote id="draft-body"></blockquote></div><div id="outcome" role="status" hidden></div></div>
+          <p id="error" class="error" role="alert" hidden></p>
+          <div class="action-bar"><span id="action-hint">Nothing happens without your review.</span><button id="triage-button" class="button primary" disabled>Run triage <span aria-hidden="true">→</span></button><div id="review-actions" hidden><button id="reject-button" class="button secondary">Reject draft</button><button id="approve-button" class="button primary">Approve simulation</button></div></div>
+        </div>
+      </div>
+    </section>
+    <footer class="page-footer"><span><span class="online-dot"></span> Running locally · No external services</span><span>Built for better support, with a human in the loop.</span></footer>
+  </main>
+</body>
+</html>

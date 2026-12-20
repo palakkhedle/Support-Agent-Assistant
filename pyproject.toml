@@ -39,6 +39,7 @@ packages = ["email_assistant"]
 
 [tool.setuptools.package-data]
 "*" = ["py.typed"]
+"email_assistant" = ["web/*.html", "web/*.css", "web/*.js"]
 
 [tool.ruff]
 lint.select = [
